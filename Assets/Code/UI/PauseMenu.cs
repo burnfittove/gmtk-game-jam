@@ -18,6 +18,7 @@ public class PauseMenu : MonoBehaviour
     private void ChangePauseState(InputAction.CallbackContext ctx)
     {
         _isPaused = !_isPaused;
+        // change
 
         if (_isPaused) Pause();
         else Resume();
